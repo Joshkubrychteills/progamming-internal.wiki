@@ -23,9 +23,9 @@ playerXspeed, playerYspeed
         leftKeyPressed 
         rightKeyPressed 
         
-        difficulty 
-         pass 
-        totalPipes
+        difficulty = string
+        pass = boolen
+        totalPipes = num
 
 gameRun = true // this is for running game and game over 
 
@@ -33,7 +33,7 @@ gameRun = true // this is for running game and game over
 
 Array  
 
-Enemies (old muliple objects for enemy info) 
+Enemies (hold multiple objects for enemy info) 
 
  
 
@@ -68,7 +68,9 @@ Mainloop // runs 60times per second basic runs game
 
 //if gameRun == true then run all functions inside it 
 
- 
+    colorRect( player vars ) // draw player
+    drawPipes() // draws the pipes array 
+
 
 // if gameRun is false then display endgame score and username 
 
@@ -101,3 +103,9 @@ drawEnemies
  
 
 moveEnemies  
+
+
+Relevant implications
+end user considerations = ensure that the program runs in a manner that is natural to use and understand for the user 
+aesthetics = ensuring that the program/ game is easy to view and has good contrast of colors to catch the users eye
+
